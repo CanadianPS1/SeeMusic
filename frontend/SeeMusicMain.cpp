@@ -194,11 +194,11 @@ namespace renderer{
         glClearColor(0.0f, 0.25f, 0.75f, 1.0f);
         glClear(GL_COLOR_BUFFER_BIT);
         std::vector<Shape*> shapes;
-        shapes.push_back(CreateShape::CreateRectangle(50,80,150,80, 213, 80, 150, 80));
-        shapes.push_back(CreateShape::CreateRectangle(110, 260, 110, 130, 255, 255, 0, 255));
-        shapes.push_back(CreateShape::CreateRectangle(320, 125, 150, 200, 190, 74, 194, 255));
-        shapes.push_back(CreateShape::CreateRectangle(610, 60, 150, 180, 0, 244, 74, 255));
-        shapes.push_back(CreateShape::CreateRectangle(590, 330, 240, 135, 255, 0, 0, 255));
+        shapes.push_back(CreateShape::CreateRectangle(50,80,150,80,ShapeColors::pink.r,ShapeColors::pink.g,ShapeColors::pink.b,ShapeColors::pink.a));
+        shapes.push_back(CreateShape::CreateRectangle(110,260,110,130,ShapeColors::yellow.r,ShapeColors::yellow.g,ShapeColors::yellow.b,ShapeColors::yellow.a));
+        shapes.push_back(CreateShape::CreateRectangle(320,125,150,200,ShapeColors::purple.r,ShapeColors::purple.g,ShapeColors::purple.b,ShapeColors::purple.a));
+        shapes.push_back(CreateShape::CreateRectangle(610,60,150,180,ShapeColors::green.r,ShapeColors::green.g,ShapeColors::green.b,ShapeColors::green.a));
+        shapes.push_back(CreateShape::CreateRectangle(590,330,240,135,ShapeColors::red.r,ShapeColors::red.g,ShapeColors::red.b,ShapeColors::red.a));
         for(Shape* shape : shapes){
             rendererGL->setDrawColor(shape->color.x, shape->color.y, shape->color.z, shape->color.a);
             rendererGL->fillOval(&shape->shape);
